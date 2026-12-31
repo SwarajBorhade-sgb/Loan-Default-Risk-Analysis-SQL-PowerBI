@@ -52,7 +52,6 @@ This analysis answers core credit underwriting and portfolio risk questions:
 * **`sql/loan_default_risk_analysis_Sql.sql`** – Complete MySQL queries answering all risk analysis questions.
 * **`dashboard/Loan_Default_Risk_Analysis.pbix`** – Interactive Power BI Desktop report.
 * **`data/loan_applications.csv` & `data/borrower_profiles.csv`** – Source datasets.
-* **`data/Overall default.csv`** – Exported summary table.
 
 ---
 
