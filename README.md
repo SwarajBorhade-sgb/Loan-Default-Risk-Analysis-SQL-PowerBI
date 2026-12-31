@@ -2,13 +2,13 @@
 
 An end-to-end **Credit Risk & Loan Default Analysis** project combining **MySQL** for risk segmentation and **Power BI** for interactive executive reporting. The dashboard evaluates **601 loan applications** and **146 defaults (24% default rate)** to identify key risk drivers across borrower profiles and loan characteristics.
 
+*Project prompt and dataset sourced from [Analyst Builder](https://analystbuilder.com/projects/loan-default-risk-analysis-Vjfdl).*
+
 ---
 
 ## 📸 Dashboard Preview
-![Loan Default Risk Analysis Dashboard](<img width="1377" height="776" alt="Screenshot 2027-01-01 010824" src="https://github.com/user-attachments/assets/22df4f8c-298f-4c0c-866b-ad64481ab348" />
-)
+<img width="1377" height="776" alt="Screenshot 2027-01-01 010824" src="https://github.com/user-attachments/assets/a55d34b6-6e40-4b12-a40e-402eb418a37f" />
 
-*(Upload a high-res screenshot of your final Power BI page as `dashboard/dashboard_preview.png` so it renders here automatically.)*
 
 ---
 
@@ -64,7 +64,14 @@ This analysis answers core credit underwriting and portfolio risk questions:
 
 ---
 
+## 📚 Data Source & Acknowledgments
+The dataset (`loan_applications.csv`, `borrower_profiles.csv`) and project case study prompt were sourced from the [Loan Default Risk Analysis Project on Analyst Builder](https://analystbuilder.com/projects/loan-default-risk-analysis-Vjfdl).
+
+All SQL queries, Power Query transformations, data modeling, DAX measures, and Power BI dashboard design were completed independently by me.
+
+---
+
 ## 👤 Author
 **Swaraj Borhade**  
 Data Analyst | BFSI & Financial Services  
-[GitHub](https://github.com/SwarajBorhade-sgb) • [LinkedIn](https://www.linkedin.com/in/swaraj-borhade-921a411a4/)
+[GitHub](
