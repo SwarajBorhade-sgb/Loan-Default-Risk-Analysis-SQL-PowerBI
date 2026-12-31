@@ -5,7 +5,8 @@ An end-to-end **Credit Risk & Loan Default Analysis** project combining **MySQL*
 ---
 
 ## 📸 Dashboard Preview
-![Loan Default Risk Analysis Dashboard](dashboard/dashboard_preview.png)
+![Loan Default Risk Analysis Dashboard](<img width="1377" height="776" alt="Screenshot 2027-01-01 010824" src="https://github.com/user-attachments/assets/22df4f8c-298f-4c0c-866b-ad64481ab348" />
+)
 
 *(Upload a high-res screenshot of your final Power BI page as `dashboard/dashboard_preview.png` so it renders here automatically.)*
 
