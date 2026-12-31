@@ -74,4 +74,5 @@ All SQL queries, Power Query transformations, data modeling, DAX measures, and P
 ## 👤 Author
 **Swaraj Borhade**  
 Data Analyst | BFSI & Financial Services  
-[GitHub](
+[GitHub](https://github.com/SwarajBorhade-sgb) • [LinkedIn](https://www.linkedin.com/in/swaraj-borhade-921a411a4/)
+```[cite: 1, 8]
